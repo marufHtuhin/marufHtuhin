@@ -97,7 +97,7 @@ An AI-powered, bilingual (Bangla/English) fair-price agricultural marketplace co
 
 **Tech Stack:** React, TypeScript, Python, FastAPI, MySQL, scikit-learn, Google Gemini, Docker
 
-🔗 [Live Demo](https://farmmarket-gdcm.onrender.com) · [View Project](https://github.com/marufHtuhin/FarmMarket)
+🔗 [Live Demo](https://farmmarketai.vercel.app) · [View Project](https://github.com/marufHtuhin/FarmMarket)
 
 ---
 
@@ -203,7 +203,7 @@ A backend-focused Point of Sale API designed to manage products, users, authenti
 
 <p align="center">
 
-  <a href="https://marufhtuhin.vercel.app">
+  <a href="https://marufhtuhin.dev">
     <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
   </a>
 
